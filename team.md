@@ -1,35 +1,13 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
+<a href="https://github.com/Hadiab">
 <img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
-<a href="https://github.com/douglascrockford">
+<a href="https://github.com/mohamadir">
 <img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
+<a href="https://github.com/mayasma">
 <img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
+<a href="https://github.com/hosenja">
 <img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
+<a href="https://github.com/osyejda">
 <img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
-
-## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
-
-## Client
-
-### Other stakeholders in the project
-- Course team
-
-## Team Values
-
-0. A
-0. B
-0. C
-
-## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
-
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
