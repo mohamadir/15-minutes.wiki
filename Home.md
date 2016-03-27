@@ -7,7 +7,6 @@ Design Main Goals:
 •	Web Oriented Application - Upgrade the application to pull data from the server using the web.(for update the other users about the new updates that Occurs in real time)
 •	Verification Engine - Build an engine to Verify users and needed data
 
-Capabilities
 -
 Capabilities
 Priority
@@ -37,7 +36,6 @@ Low
 Have a connection but the DB have a bug
 •	Db failure
 ◦	
-
 Product Distribution:
 •	Fill complaint - This is a main feature of the app ,thus it will be implemented first
 •	Facebook Connect - To manage user
