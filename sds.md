@@ -1,4 +1,4 @@
-Design Main Goals:
+###Design Main Goals:
 •	Application – build a professional application is very important for us because it’s the big job in our project the app will be designed for Apple and Android users.
 •	Data Base - The Db is a very important feature of our product, so we'll work on it after the app have 50% complete, we have a DB but it saves on excel documents, we will Replace the excel documenters to professional DB.
 •	Facebook Connect - We will learn to use Facebook connection and interface
