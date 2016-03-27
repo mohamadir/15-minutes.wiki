@@ -7,14 +7,16 @@ Design Main Goals:
 •	Web Oriented Application - Upgrade the application to pull data from the server using the web.(for update the other users about the new updates that Occurs in real time)
 •	Verification Engine - Build an engine to Verify users and needed data
 
-Capabilities
--	Capabilities	Priority	Description	Risks
-1	Filling a complaint and send	High	This is the main feature of the app	None
-2	Facebook Login	High	Login to system using Facebook account	Problem Using API's
-3	Impossibility of filling a complaint
-Impossibility of real-time update	High	No connection between the DB and the app	•	Connection failure
-4	Impossibility of filling a complaint
-Impossibility of real-time update	Low	Have a connection but the DB have a bug	•	Db failure◦	
+#### Capabilities  
+
+|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
+| --- | --- | ---| --- | --- |
+| 1 | Filling a complaint and send | High | This is the main feature of the app | None|
+| 2 | Facebook Login | High | Login to system using Facebook account | Problem Using API's|
+| 3 | Impossibility of filling a complaint
+Impossibility of real-time update | High | No connection between the DB and the app|  Connection failure |
+| 4 | 	Db failure| Low |Have a connection but the DB have a bug | Impossibility of filling a complaint
+Impossibility of real-time update|
 
 Product Distribution:
 •	Fill complaint - This is a main feature of the app ,thus it will be implemented first
