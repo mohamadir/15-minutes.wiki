@@ -18,17 +18,17 @@ Impossibility of real-time update | High | No connection between the DB and the 
 | 4 | 	Db failure| Low |Have a connection but the DB have a bug | Impossibility of filling a complaint
 Impossibility of real-time update|
 
-Product Distribution:
+####Product Distribution:
 •	Fill complaint - This is a main feature of the app ,thus it will be implemented first
 •	Facebook Connect - To manage user
 •	Update and the real-time - a Key feature in the product ,based on second place
 
 
-Development Page
-Diagrams
-Class Diagram and CRC
-Deployment Diagram
-Database Diagram
+##Development Page
+##Diagrams
+##Class Diagram and CRC
+##Deployment Diagram
+##Database Diagram
 Sequence Diagram
 Document
 For More Info: SDS DOC
