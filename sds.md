@@ -31,7 +31,7 @@ Impossibility of real-time update|
 ![](https://raw.githubusercontent.com/mohamadir/15-minutes/master/Uml%20Modeling.png)
 ##Deployment Diagram
 ##Database Diagram
-Sequence Diagram
+##Sequence Diagram
 Document
 For More Info: SDS DOC
 Product Documentation
