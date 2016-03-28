@@ -27,6 +27,8 @@ Impossibility of real-time update|
 ##Development Page
 ##Diagrams
 ##Class Diagram and CRC
+![](https://api.genmymodel.com/projects/_KL4dYPTJEeWQJr9tIyoRLg/diagrams/_KL4dYvTJEeWQJr9tIyoRLg/png)
+![](https://raw.githubusercontent.com/mohamadir/15-minutes/master/Uml%20Modeling.png)
 ##Deployment Diagram
 ##Database Diagram
 Sequence Diagram
