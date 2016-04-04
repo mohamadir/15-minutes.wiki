@@ -33,7 +33,7 @@ Impossibility of real-time update|
 ##Database Diagram
 ##Sequence Diagram
 
-#### Capabilities 
+#### Non Functional Requests
 
 |  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
 | --- | --- | ---| --- | --- |
