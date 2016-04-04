@@ -11,11 +11,11 @@
 | 5             | Sing In | as an user , I can to sing in to the system with the username or with Facebook  | 
 | 6             | Sing Up | as an Guest , I can to sing Up with the email or the Facebook   | 
 
-**Iteration Conclusion**
+###Iteration Conclusion
 * Setup MongoDB
 * Update User with basic information
 
-**Required systems:**
+###Required systems:
 * Application for android and iOS 
 * Database
 * Web page for the admin
