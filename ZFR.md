@@ -10,6 +10,12 @@
 | 4             | Access Data | as an admin , I can get all the information about all the complaint that the organization get from the users , and Their status , the information about all the users Registered or not | 
 | 5             | Sing In | as an user , I can to sing in to the system with the username or with Facebook  | 
 | 6             | Sing Up | as an Guest , I can to sing Up with the email or the Facebook   | 
-***
 
-***
+**Iteration Conclusion**
+* Setup MongoDB
+* Update User with basic information
+
+**Required systems:**
+* Application for android and iOS 
+* Database
+* Web page for the admin
