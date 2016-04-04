@@ -32,6 +32,11 @@ Impossibility of real-time update|
 ##Deployment Diagram
 ##Database Diagram
 ##Sequence Diagram
+
+#### Capabilities 
+
+|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
+| --- | --- | ---| --- | --- |
 Document
 For More Info: SDS DOC
 Product Documentation
