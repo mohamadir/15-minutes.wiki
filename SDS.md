@@ -37,8 +37,8 @@ Impossibility of real-time update|
 
 #### Non Functional Requests
 
-|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
-| --- | --- | ---| --- | --- |
+|  -  | **Requirement** | **Description** |
+| --- | --- | ---|
 Document
 For More Info: SDS DOC
 Product Documentation
