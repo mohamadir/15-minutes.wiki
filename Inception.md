@@ -9,19 +9,19 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
-### Risk Management
+#Project Inception / Planning Page
 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+####Tools
 
-## Development
+Mean Stack:
 
-### Tools
++ MongoDB
++ ExpressJS
++ AngularJS
++ NodeJS
 
-### Deployment
+####Deployment
+[15-Minutes](https://github.com/mohamadir/15-minutes)
 
 ### Version Control
 
