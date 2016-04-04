@@ -31,7 +31,7 @@ Impossibility of real-time update|
 ![](https://raw.githubusercontent.com/mohamadir/15-minutes/master/Uml%20Modeling.png)
 ##Deployment Diagram
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/dd.jpg)
-##Database Diagram
+
 ##Sequence Diagram
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/sd.jpg)
 
