@@ -9,3 +9,4 @@
     - [Risk Management](https://github.com/mohamadir/15-minutes/wiki/Risk-Management)
 + [Iterations](https://github.com/mohamadir/15-minutes/wiki/Iterations)
     - [0 - ZFR](https://github.com/mohamadir/15-minutes/wiki/ZFR)
+    - [1 - MVP](https://github.com/mohamadir/15-minutes/wiki/MVP)
