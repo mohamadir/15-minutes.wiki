@@ -19,7 +19,7 @@ Code review will be done according to the team separation, e.g client side and s
 From the point of view of client side developers, the server side developers working well.
 And from the point of view of server side developers, the client side developers also working well.
 
-[](https://github.com/mohamadir/15-minutes/blob/master/project/mongo.png)
+![Mongo Setup](https://github.com/mohamadir/15-minutes/blob/master/project/mongo.png)
 
 ##Iteration Conclusion
 * Finishing the connection between nodejs and mongodb and ionic.
