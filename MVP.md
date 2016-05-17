@@ -19,8 +19,8 @@ From the point of view of client side developers, the server side developers wor
 And from the point of view of server side developers, the client side developers also working well.
 
 ##Testing
-We tested the client side app with ionic view app that view our app to testing
-We tested the server side with unit testing package called mocha a feature-rich JavaScript test framework running on Node.js and in the browser 
+* We tested the client side app with ionic view app that view our app to testing
+* We tested the server side with unit testing package called mocha a feature-rich JavaScript test framework running on Node.js and in the browser 
 ![Mongo Setup](https://github.com/mohamadir/15-minutes/blob/master/project/mongo.png)
 
 ##Iteration Conclusion
