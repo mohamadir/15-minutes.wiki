@@ -13,12 +13,14 @@ In this iteration we installed mongodb to azure and build node js server that gi
 ##Iteration Roles
 * The whole team
 
-
 ##Code review
 Code review will be done according to the team separation, e.g client side and server side developers.
 From the point of view of client side developers, the server side developers working well.
 And from the point of view of server side developers, the client side developers also working well.
 
+##Testing
+We tested the client side app with ionic view app that view our app to testing
+We tested the server side with unit testing package called mocha a feature-rich JavaScript test framework running on Node.js and in the browser 
 ![Mongo Setup](https://github.com/mohamadir/15-minutes/blob/master/project/mongo.png)
 
 ##Iteration Conclusion
