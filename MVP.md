@@ -14,9 +14,8 @@ In this iteration we installed mongodb to azure and build node js server that gi
 * The whole team
 
 ##Code review
-Code review will be done according to the team separation, e.g client side and server side developers.
-From the point of view of client side developers, the server side developers working well.
-And from the point of view of server side developers, the client side developers also working well.
+Abdalhadi - [issues](https://github.com/mohamadir/15-minutes/issues/9)
+Mohamd - [issues](https://github.com/mohamadir/15-minutes/issues/8)
 
 ##Testing
 * We tested the client side app with ionic view app that view our app to testing
