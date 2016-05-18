@@ -8,7 +8,7 @@ In this iteration we installed mongodb to azure and build node js server that gi
 * Setting the angular route with node routing.
 
 ##Mvp Issues
-* [Issues](https://github.com/mohamadir/15-minutes/issues)
+* [Issues]https://github.com/mohamadir/15-minutes/issues/7)
 
 ##Iteration Roles
 * The whole team
