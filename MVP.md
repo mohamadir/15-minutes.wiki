@@ -14,8 +14,8 @@ In this iteration we installed mongodb to azure and build node js server that gi
 * The whole team
 
 ##Code review
-Abdalhadi - [issues](https://github.com/mohamadir/15-minutes/issues/9)
-Mohamd - [issues](https://github.com/mohamadir/15-minutes/issues/8)
+Abdalhadi - [issues](https://github.com/mohamadir/15-minutes/issues/9)<br>
+Mohamd - [issues](https://github.com/mohamadir/15-minutes/issues/8)<br>
 
 ##Testing
 * We tested the client side app with ionic view app that view our app to testing
