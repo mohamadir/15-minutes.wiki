@@ -20,6 +20,7 @@ And from the point of view of server side developers, the client side developers
 
 ##Testing
 * We tested the client side app with ionic view app that view our app to testing
+     - in the CMD/GITBASH writing (ionic server --lab) and it show to us in html page how it works.
 * We tested the server side with unit testing package called mocha a feature-rich JavaScript test framework running on Node.js and in the browser 
 ![Mongo Setup](https://github.com/mohamadir/15-minutes/blob/master/project/mongo.png)
 
