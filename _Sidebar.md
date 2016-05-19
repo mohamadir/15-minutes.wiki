@@ -10,4 +10,4 @@
 + [Iterations](https://github.com/mohamadir/15-minutes/wiki/Iterations)
     - [0 - ZFR](https://github.com/mohamadir/15-minutes/wiki/ZFR)
     - [1 - MVP](https://github.com/mohamadir/15-minutes/wiki/MVP)
-    - [2 - itr2](https://github.com/mohamadir/15-minutes/wiki/itr2)
+    - [2 - ASM](https://github.com/mohamadir/15-minutes/wiki/asm)
