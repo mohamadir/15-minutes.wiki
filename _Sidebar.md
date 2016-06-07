@@ -10,5 +10,5 @@
 + [Iterations](https://github.com/mohamadir/15-minutes/wiki/Iterations)
     - [0 - ZFR](https://github.com/mohamadir/15-minutes/wiki/ZFR)
     - [1 - MVP](https://github.com/mohamadir/15-minutes/wiki/MVP)
-    - [2 - CS](https://github.com/mohamadir/15-minutes/wiki/asm)
+    - [2 - CS](https://github.com/mohamadir/15-minutes/wiki/Client-Side)
     - [3 - SS](https://github.com/mohamadir/15-minutes/wiki/asm)
