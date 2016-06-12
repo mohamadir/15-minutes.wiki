@@ -11,7 +11,9 @@ to achieve all the 15 minutes client requirements in client side and also in ser
 - [Client Side - Adding open text to home page](https://github.com/mohamadir/15-minutes/issues/13)
 - [Client Side - Change the app page's](https://github.com/mohamadir/15-minutes/issues/12)
 
-![https://github.com/mohamadir/15-minutes/blob/master/project/unspecified.png]
+![](https://github.com/mohamadir/15-minutes/blob/master/project/unspecified.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/2.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/3.png)
 
 ##Iteration Roles
 * @hadiab - [issue - 24](https://github.com/mohamadir/15-minutes/issues/24)
