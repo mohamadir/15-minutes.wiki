@@ -4,25 +4,26 @@
 to achieve all the 15 minutes client requirements in the server side
 
 ##Main issues 
-- [Client side - add image slides in succes header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
-- [Client side - add new tab "extra report"](https://github.com/mohamadir/15-minutes/issues/23)
-- [Client Side - Adding email feature](https://github.com/mohamadir/15-minutes/issues/15)
-- [Client Side - Update the app form](https://github.com/mohamadir/15-minutes/issues/14)
-- [Client Side - Adding open text to home page](https://github.com/mohamadir/15-minutes/issues/13)
-- [Client Side - Change the app page's](https://github.com/mohamadir/15-minutes/issues/12)
+- [Server Side - Adding Graphs](https://github.com/mohamadir/15-minutes/issues/19)
+- [Server Side - Change the displaying data for the report page](https://github.com/mohamadir/15-minutes/issues/18)
+- [Server Side - Adding Filter for the data](https://github.com/mohamadir/15-minutes/issues/17)
+- [Server Side - Adding Excel option](https://github.com/mohamadir/15-minutes/issues/20)
+- [Server Side - Adding note input](https://github.com/mohamadir/15-minutes/issues/21)
+- [Server Side - Connect the node js to wordpress](https://github.com/mohamadir/15-minutes/issues/22)
 
-![](https://github.com/mohamadir/15-minutes/blob/master/project/unspecified.png)
-![](https://github.com/mohamadir/15-minutes/blob/master/project/2.png)
-![](https://github.com/mohamadir/15-minutes/blob/master/project/3.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/ss1.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/ss4.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/ss2.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/ss3.png)
 
 ##Iteration Roles
-* @hadiab - [issue - 24](https://github.com/mohamadir/15-minutes/issues/24)
-* @hadiab - [issue - 23](https://github.com/mohamadir/15-minutes/issues/23)
-* @mohamdib - [issue - 15](https://github.com/mohamadir/15-minutes/issues/15)
-* @hosuen - [issue - 14](https://github.com/mohamadir/15-minutes/issues/14)
-* @osayd - [issue - 13](https://github.com/mohamadir/15-minutes/issues/13)
-* @mayasma - [issue - 12](https://github.com/mohamadir/15-minutes/issues/12)
+* @hadiab - [issue - 17](https://github.com/mohamadir/15-minutes/issues/17)
+* @hadiab - [issue - 18](https://github.com/mohamadir/15-minutes/issues/18)
+* @mohamdib - [issue - 19](https://github.com/mohamadir/15-minutes/issues/19)
+* @hosuen - [issue - 20](https://github.com/mohamadir/15-minutes/issues/20)
+* @osayd - [issue - 21](https://github.com/mohamadir/15-minutes/issues/21)
+* @mayasma - [issue - 22](https://github.com/mohamadir/15-minutes/issues/22)
 
 ##Iteration Conclusion
-* Finishing the client side app that work with android and ios.
-* test and fix any bugs we found. 
+* Finishing the server side website that receive all the mobile app report's and store them in the database (mongoDB).
+* test with unit testing with mocha and chai. 
