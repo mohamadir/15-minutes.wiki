@@ -1,7 +1,7 @@
 #Iteration 2 - CS (Client Side)
 
 ##iteration goals
-to achieve all the 15 minutes client requirements in client side and also in server side as well
+to achieve all the 15 minutes client requirements in the client side
 
 ##Main issues 
 - [Client side - add image slides in succes header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
