@@ -5,9 +5,9 @@
 - publish the web app to azure
 
 ##Main issues 
-- [Server Side - Publish the mobile app to google play store for android](https://github.com/mohamadir/15-minutes/issues/19)
-- [Server Side - Publish the mobile app to app store for ios](https://github.com/mohamadir/15-minutes/issues/18)
-- [Server Side - Publish the web app to azure](https://github.com/mohamadir/15-minutes/issues/17)
+- [Final Iteration - Publish the mobile app to google play store for android](https://github.com/mohamadir/15-minutes/issues/19)
+- [Final Iteration - Publish the mobile app to app store for ios](https://github.com/mohamadir/15-minutes/issues/18)
+- [Final Iteration - Publish the web app to azure](https://github.com/mohamadir/15-minutes/issues/17)
 
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/ss1.png)
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/ss4.png)
