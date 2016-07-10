@@ -6,14 +6,14 @@
 - publish the web app to azure
 
 ##Main issues 
-- [Final Iteration - Publish the mobile app to google play store for android](https://github.com/mohamadir/15-minutes/issues/19)
-- [Final Iteration - Publish the mobile app to app store for ios](https://github.com/mohamadir/15-minutes/issues/18)
-- [Final Iteration - Publish the web app to azure](https://github.com/mohamadir/15-minutes/issues/17)
+- [Final Iteration - Publish the mobile app to google play store for android](https://github.com/mohamadir/15-minutes/issues/28)
+- [Final Iteration - Publish the mobile app to app store for ios](https://github.com/mohamadir/15-minutes/issues/29)
+- [Final Iteration - Publish the web app to azure](https://github.com/mohamadir/15-minutes/issues/30)
 
-![](https://github.com/mohamadir/15-minutes/blob/master/project/ss1.png)
-![](https://github.com/mohamadir/15-minutes/blob/master/project/ss4.png)
-![](https://github.com/mohamadir/15-minutes/blob/master/project/ss2.png)
-![](https://github.com/mohamadir/15-minutes/blob/master/project/ss3.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/store1.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/store2.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/store3.png)
+
 
 ##Iteration Roles
 * @hadiab - Publish the mobile app to google play store in android
