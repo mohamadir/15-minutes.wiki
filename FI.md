@@ -1,8 +1,8 @@
 #Iteration 4 - FI (Final Iteration)
 
 ##iteration goals
-- publish the mobile app to google play store in android
-- publish the mobile app to app store in ios
+- publish the mobile app to google play store for android
+- publish the mobile app to app store for ios
 - publish the web app to azure
 
 ##Main issues 
