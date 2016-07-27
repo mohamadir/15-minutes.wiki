@@ -16,12 +16,12 @@
 
 
 ##Iteration Roles
-* @hadiab - [issue - 24](https://github.com/mohamadir/15-minutes/issues/24)
-* @hadiab - [issue - 23](https://github.com/mohamadir/15-minutes/issues/23)
-* @mohamdib - [issue - 15](https://github.com/mohamadir/15-minutes/issues/15)
-* @hosuen - [issue - 14](https://github.com/mohamadir/15-minutes/issues/14)
-* @osayd - [issue - 13](https://github.com/mohamadir/15-minutes/issues/13)
-* @mayasma - [issue - 12](https://github.com/mohamadir/15-minutes/issues/12)
+* @hadiab - [Client side - add image slides in success header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
+* @hadiab - [Client Side - Adding email feature](https://github.com/mohamadir/15-minutes/issues/23)
+* @mohamdib - [Client Side - Adding email feature](https://github.com/mohamadir/15-minutes/issues/15)
+* @hosuen - [Client Side - Update the app form](https://github.com/mohamadir/15-minutes/issues/14)
+* @osayd - [Client Side - Adding open text to home page](https://github.com/mohamadir/15-minutes/issues/13)
+* @mayasma - [Client Side - Change the app page's](https://github.com/mohamadir/15-minutes/issues/12)
 
 ##testing
 ####We use our client side app with 
