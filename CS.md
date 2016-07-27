@@ -23,9 +23,20 @@ to achieve all the 15 minutes client requirements in the client side
 ##testing
 ####We use our client side app with 
 - 1. browser
+  * Testing your app in a browser 
+  * This will start a live-reload server for the project. 
+  * When changes are made to any HTML, CSS, or JavaScript files, 
+    the browser will automatically reload when the files are saved.
+
+![](https://github.com/mohamadir/15-minutes/blob/master/project/brw1.png)
+![](https://github.com/mohamadir/15-minutes/blob/master/project/brw2.png)
+
 - 2. ionic view
   * makes it easy to share your Ionic and Cordova apps with clients and testers around the world, 
     all without ever going through the App Store.  
+  * functions like your own mobile app portfolio,
+    It allows you to test the Ionic apps you are developing across devices your own.
+
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/unspecified.png)
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/2.png)
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/3.png)
