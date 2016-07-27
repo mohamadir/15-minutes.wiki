@@ -2,9 +2,9 @@
 
 ##iteration goals
 * after we do the server setup in the previous iteration on azure with mongoDB,
-  now we can test the app and send an api, 
-* send a report model that mongodb can accept as a json collection
-* to achieve all the 15 minutes client requirements in the client side
+  now we can test the app and send an api.
+* send a report model that mongodb can accept as a json collection.
+* to achieve all the 15 minutes client requirements in the client side.
 
 ##Main issues 
 - [Client side - add image slides in success header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
