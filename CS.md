@@ -4,7 +4,7 @@
 to achieve all the 15 minutes client requirements in the client side
 
 ##Main issues 
-- [Client side - add image slides in succes header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
+- [Client side - add image slides in success header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
 - [Client side - add new tab "extra report"](https://github.com/mohamadir/15-minutes/issues/23)
 - [Client Side - Adding email feature](https://github.com/mohamadir/15-minutes/issues/15)
 - [Client Side - Update the app form](https://github.com/mohamadir/15-minutes/issues/14)
@@ -23,9 +23,19 @@ to achieve all the 15 minutes client requirements in the client side
 * @osayd - [issue - 13](https://github.com/mohamadir/15-minutes/issues/13)
 * @mayasma - [issue - 12](https://github.com/mohamadir/15-minutes/issues/12)
 
+##testing
+####We use our client side app with 
+- 1. browser
+- 2. ionic view
+
+##Summary
+- change the css  framework form bootstrap to angular material 
+- adding paging to the report and the report request from the server
+- adding map feature to display all the report location
+
 ##Iteration Conclusion
-* Finishing the client side app that work with android and ios.
-* test and fix any bugs we found. 
+* Finishing the server side website that receive all the mobile app report's and store them in the database (mongoDB).
+* test the app with unit testing with mocha and chai. 
 
 ##Next Iteration
 * [Iteration 3 - SS](https://github.com/mohamadir/15-minutes/wiki/SS)
