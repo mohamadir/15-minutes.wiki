@@ -1,7 +1,10 @@
 #Iteration 2 - CS (Client Side)
 
 ##iteration goals
-to achieve all the 15 minutes client requirements in the client side
+* after we do the server setup in the previous iteration on azure with mongoDB,
+  now we can test the app and send an api, 
+* send a report model that mongodb can accept as a json collection
+* to achieve all the 15 minutes client requirements in the client side
 
 ##Main issues 
 - [Client side - add image slides in success header at 'about us' tab](https://github.com/mohamadir/15-minutes/issues/24)
@@ -42,13 +45,14 @@ to achieve all the 15 minutes client requirements in the client side
 ![](https://github.com/mohamadir/15-minutes/blob/master/project/3.png)
 
 ##Summary
-- change the css  framework form bootstrap to angular material 
-- adding paging to the report and the report request from the server
-- adding map feature to display all the report location
+- Adding email feature after a client send a report
+- Adding camera feature to the app that client can attach images
+- Adding GPS feature that give the client option to send his location
 
+ 
 ##Iteration Conclusion
-* Finishing the server side website that receive all the mobile app report's and store them in the database (mongoDB).
-* test the app with unit testing with mocha and chai. 
+* Finishing the client side mobile app that give the client the ability to send a report on bus's with images and location
+* test the app with ionic view and the browser. 
 
 ##Next Iteration
 * [Iteration 3 - SS](https://github.com/mohamadir/15-minutes/wiki/SS)
